@@ -468,7 +468,7 @@ export function renderNotes(main, site) {
     el("section", { class: "wrap page-hero" }, [
       el("div", { class: "kicker" }, "Notes"),
       el("h1", {}, "Operator notes, not a blog farm."),
-      el("p", {}, "Searchable write-ups from cost work, Harbor, WireGuard, tracing, and release flags.")
+      el("p", {}, "Searchable write-ups from cost work, Harbor, WireGuard, tracing, and release flags. A developing knowledge series will explore Agentic AI for telemetry correlation, evidence-grounded incident response, PagerDuty alert enrichment, and safe DevOps assistants.")
     ]),
     el("section", { class: "wrap" }, [
       el("div", { class: "search-row" }, [search, filters]),
@@ -494,24 +494,38 @@ export function renderContact(main, site) {
   const name = el("input", { id: "name", name: "name", required: true, maxlength: "80" });
   const email = el("input", { id: "email", name: "email", type: "email", required: true });
   const message = el("textarea", { id: "message", name: "message", required: true, maxlength: "2000" });
+  const draft = el("textarea", {
+    id: "draft-message",
+    readonly: true,
+    hidden: true,
+    rows: "5",
+    "aria-label": "Draft message to copy"
+  });
 
   const form = el("form", { class: "form" }, [
     el("label", { for: "name" }, ["Name", name]),
     el("label", { for: "email" }, ["Email", email]),
     el("label", { for: "message" }, ["Message", message]),
     el("button", { class: "btn primary", type: "submit" }, "Copy message"),
-    status
+    status,
+    el("label", { for: "draft-message" }, ["Draft to copy", draft])
   ]);
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     if (!form.reportValidity()) return;
     const payload = `Hi Siddhant,\n\n${message.value.trim()}\n\n— ${name.value.trim()} (${email.value.trim()})`;
+    draft.value = "";
+    draft.hidden = true;
     try {
       await navigator.clipboard.writeText(payload);
       status.textContent = "Message copied. Paste it into LinkedIn or GitHub.";
     } catch {
-      status.textContent = "Clipboard blocked. Select the drafted text after opening LinkedIn.";
+      draft.value = payload;
+      draft.hidden = false;
+      draft.focus();
+      draft.select();
+      status.textContent = "Clipboard blocked. The drafted message is selected below; copy it and paste it into LinkedIn.";
     }
     window.open(site.profile.links.linkedin, "_blank", "noreferrer");
   });
@@ -526,6 +540,7 @@ export function renderContact(main, site) {
       el("article", { class: "card" }, [
         el("h3", {}, "Direct"),
         el("p", {}, site.profile.availability),
+        el("p", {}, [el("a", { href: `mailto:${site.profile.email}` }, site.profile.email)]),
         el("div", { class: "hero-actions" }, [
           linkBtn(site.profile.links.linkedin, "LinkedIn", "btn primary"),
           linkBtn(site.profile.links.github, "GitHub", "btn")
