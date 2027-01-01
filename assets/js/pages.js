@@ -468,7 +468,7 @@ export function renderNotes(main, site) {
     el("section", { class: "wrap page-hero" }, [
       el("div", { class: "kicker" }, "Notes"),
       el("h1", {}, "Operator notes, not a blog farm."),
-      el("p", {}, "Searchable write-ups from cost work, Harbor, WireGuard, tracing, and release flags. A developing knowledge series will explore Agentic AI for telemetry correlation, evidence-grounded incident response, PagerDuty alert enrichment, and safe DevOps assistants.")
+      el("p", {}, "Searchable write-ups from cost work, Harbor, WireGuard, tracing, and release flags. The Agentic AI series explores telemetry correlation, evidence-grounded incident response, alert enrichment, and safe DevOps assistants.")
     ]),
     el("section", { class: "wrap" }, [
       el("div", { class: "search-row" }, [search, filters]),
