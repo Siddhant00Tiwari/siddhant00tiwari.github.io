@@ -4,10 +4,10 @@
     "shortName": "Siddhant",
     "handle": "root@siddhant",
     "role": "DevOps & Cloud Infrastructure Engineer",
-    "tagline": "I design resilient platforms with a bias for Kubernetes, cost control, and zero-trust access.",
-    "summary": "DevOps Engineer with 1.5+ years of experience in designing, automating, and securing cloud infrastructure. Specialized in AWS, Hetzner Cloud, Kubernetes, Docker, CI/CD, IaC, observability, and DevSecOps.",
-    "location": "Bhopal, M.P.",
-    "availability": "Open to platform, SRE, and DevOps roles",
+    "tagline": "Building secure, reliable and cost-efficient infrastructure through automation, Kubernetes and GitOps.",
+    "summary": "DevOps & Cloud Infrastructure Engineer with 2 years of hands-on professional experience building, automating, securing, and maintaining production infrastructure across AWS and Hetzner Cloud. Experienced in Kubernetes, Docker, CI/CD automation, Infrastructure as Code, GitOps, observability, and DevSecOps practices. Delivered measurable improvements in infrastructure cost optimization, deployment efficiency, container registry operations, and production security. Hands-on experience managing containerized workloads, standardizing deployment and rollback workflows, implementing monitoring systems, and automating infrastructure operations. Focused on building reliable, scalable, secure, and cost-efficient infrastructure through automation, cloud engineering, Kubernetes and modern GitOps practices.",
+    "location": "Bhopal, Madhya Pradesh, India",
+    "availability": "Available for opportunities across DevOps, DevSecOps, GitOps, cloud and Kubernetes engineering. Open to relocation.",
     "githubUser": "Siddhant00Tiwari",
     "timezone": "Asia/Kolkata",
     "avatar": "https://avatars.githubusercontent.com/u/110492372?v=4",
@@ -86,57 +86,109 @@
     {
       "id": "cloud",
       "name": "Cloud Platforms",
-      "items": ["AWS (EC2, ECS, S3, IAM, VPC)", "Hetzner Cloud"]
+      "items": [
+        "AWS (EC2, ECS, S3, IAM, VPC)",
+        "Hetzner Cloud"
+      ]
     },
     {
       "id": "orchestration",
-      "name": "Containerization",
-      "items": ["Kubernetes (K3s)", "Docker", "Docker Swarm", "Harbor", "Argo CD"]
+      "name": "Containerization & Orchestration",
+      "items": [
+        "Kubernetes (K3s)",
+        "Docker",
+        "Docker Swarm",
+        "Harbor",
+        "Argo CD"
+      ]
     },
     {
       "id": "delivery",
-      "name": "CI/CD & IaC",
-      "items": ["GitHub Actions", "Jenkins", "AWS CodeDeploy", "Terraform", "Ansible", "Bash"]
+      "name": "CI/CD, IaC & Automation",
+      "items": [
+        "GitHub Actions",
+        "Jenkins",
+        "AWS CodeDeploy",
+        "Terraform",
+        "OpenTofu",
+        "Ansible",
+        "Bash"
+      ]
     },
     {
       "id": "observability",
-      "name": "Observability",
-      "items": ["Datadog", "Prometheus", "Grafana", "SigNoz", "OpenReplay", "Uptime Kuma", "UptimeRobot", "Alertmanager"]
+      "name": "Observability & Monitoring",
+      "items": [
+        "Prometheus",
+        "Grafana",
+        "Alertmanager",
+        "SigNoz",
+        "Datadog",
+        "OpenReplay",
+        "Uptime Kuma",
+        "UptimeRobot"
+      ]
     },
     {
       "id": "networking",
-      "name": "Networking & Security",
-      "items": ["WireGuard VPN", "NGINX", "Apache", "ModSecurity (OWASP CRS)"]
+      "name": "Networking & Infrastructure Security",
+      "items": [
+        "WireGuard VPN",
+        "NGINX",
+        "Apache",
+        "Cloudflare",
+        "Cloudflare Zero Trust",
+        "ModSecurity (OWASP CRS)"
+      ]
     },
     {
       "id": "data",
       "name": "Databases",
-      "items": ["MySQL", "PostgreSQL"]
+      "items": [
+        "MySQL",
+        "PostgreSQL"
+      ]
     },
     {
       "id": "security",
       "name": "Security & Testing",
-      "items": ["OWASP ZAP", "Nessus", "Semgrep", "Burp Suite", "Nmap", "Gobuster", "Hydra", "Hashcat", "John the Ripper"]
+      "items": [
+        "Gitleaks",
+        "Trivy",
+        "Semgrep",
+        "OWASP ZAP",
+        "Nessus",
+        "Burp Suite",
+        "Nmap",
+        "Gobuster",
+        "Hydra",
+        "Hashcat",
+        "John the Ripper"
+      ]
     }
   ],
   "experience": [
     {
       "id": "pearlthoughts-engineer",
-      "period": "January 2026 - Present",
+      "period": "January 2026 - September 2026",
       "title": "DevOps Engineer",
       "org": "PearlThoughts",
-      "summary": "Managed production infrastructure on AWS and Hetzner Cloud, driving major cost reductions and security improvements.",
+      "summary": "Designed, optimized and operated production infrastructure across AWS and Hetzner Cloud, improving delivery efficiency, cost and security.",
       "points": [
-        "Built and maintained GitHub Actions CI/CD pipelines.",
-        "Administered Kubernetes (K3s) and Docker Swarm clusters.",
-        "Slashed AWS S3 storage costs by 88% via lifecycle policies and compression.",
-        "Migrated AWS Lambda workloads to Dockerized Python services.",
-        "Configured observability and monitoring using Datadog, Prometheus, Grafana, SigNoz, OpenReplay, Uptime Kuma, and Alertmanager.",
-        "Secured networks using WireGuard VPN to prevent public DB exposure.",
-        "Boosted security with ModSecurity (OWASP CRS) on K3s Ingress, rate limiting, and HTTP anomaly alerts.",
-        "Performed vulnerability assessments using OWASP ZAP, Nessus, and Semgrep.",
-        "Transitioned from Amazon ECR to self-hosted Harbor, reducing registry costs by ~60%.",
-        "Set up canary deployments using AWS CodeDeploy."
+        "Designed and managed production cloud infrastructure across AWS and Hetzner Cloud.",
+        "Administered Kubernetes (K3s) and Docker Swarm environments.",
+        "Designed and maintained GitHub Actions CI/CD pipelines, standardizing commit-based deployments, post-deployment verification and rollback workflows across repositories.",
+        "Reduced AWS S3 storage costs by 88% through lifecycle policies, storage optimization and backup compression.",
+        "Migrated container images from Amazon ECR to self-hosted Harbor, reducing registry costs by approximately 60%.",
+        "Reduced deployment time from approximately 21 minutes to 9 to 11 minutes through Docker Buildx optimization and Kubernetes probe tuning.",
+        "Reduced secrets-management costs by 40% by migrating from AWS Secrets Manager to Infisical.",
+        "Implemented CI security gates using Gitleaks and Trivy; updated vulnerable or outdated container base images and validated remediation using Trivy.",
+        "Consolidated observability around Prometheus and Grafana and improved database backup monitoring and alerting.",
+        "Implemented WireGuard-based private infrastructure access and VPN-restricted SSH.",
+        "Enabled VM-level audit logging and centralized Kubernetes audit event monitoring.",
+        "Used Terraform, OpenTofu and Ansible for infrastructure and operational automation.",
+        "Implemented Cloudflare Zero Trust policies and rate limiting.",
+        "Investigated production resource spikes using metrics and container logs."
       ]
     },
     {
@@ -144,12 +196,24 @@
       "period": "June 2025 - December 2025",
       "title": "DevOps Intern",
       "org": "PearlThoughts",
-      "summary": "Supported Kubernetes and Docker-based production infrastructure and CI/CD operations.",
+      "summary": "Supported Kubernetes and Docker production environments, cloud deployments and CI/CD operations.",
       "points": [
-        "Deployed Node.js backends and CMS services on AWS EC2/ECS.",
-        "Assisted with GitHub Actions CI/CD pipelines.",
-        "Contributed to cost optimization and infrastructure automation.",
-        "Assisted with monitoring, logging, and deployment automation setups."
+        "Deployed Node.js backend applications and headless CMS services on AWS EC2 and ECS.",
+        "Built and maintained GitHub Actions workflows for testing, container builds and deployments.",
+        "Supported Kubernetes and Docker production environments.",
+        "Contributed to cost optimization, monitoring, logging and deployment automation."
+      ]
+    },
+    {
+      "id": "ite-intern",
+      "period": "October 2023 - October 2024",
+      "title": "DevOps Intern",
+      "org": "Institute for Technical Education (ITE)",
+      "summary": "Built practical experience with AWS data pipelines, serverless messaging and automated application delivery.",
+      "points": [
+        "Designed a serverless bulk email system using API Gateway, Lambda, SQS and SES, incorporating DLQ-based fault tolerance.",
+        "Developed an AWS Glue ETL pipeline to convert product data in S3 to Parquet and load it into Redshift.",
+        "Deployed a Yii2 web application on EC2 using Docker Swarm, automating delivery with Ansible and GitHub Actions."
       ]
     }
   ],
