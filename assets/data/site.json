@@ -323,6 +323,19 @@
       "tags": ["Unleash", "CI/CD", "Kubernetes"],
       "excerpt": "Shipping 100% of traffic on a Friday is a habit, not a strategy.",
       "body": "Unleash sits in front of risky behavior so a bad build does not require a full rollback to hide a feature. Combine that with a canary ReplicaSet or weighted service and you get two independent kill switches: traffic weight and flag state. That is the difference between a deploy and a release."
+    },
+    {
+      "id": "ai-devops-evidence",
+      "title": "AI-powered DevOps starts with evidence",
+      "date": "2027-01-01",
+      "tags": [
+        "Agentic AI",
+        "DevOps",
+        "Incident response",
+        "Observability"
+      ],
+      "excerpt": "An operations assistant is useful when it connects alerts to traceable telemetry, recent changes, and runbooks.",
+      "body": "An AI-powered DevOps assistant should start by gathering evidence, not changing production. When an alert fires, it can collect the relevant metrics, logs, traces, recent deployments, and matching runbook steps, then present a short incident timeline with links to the source data. That gives an engineer a faster way to connect signals while keeping each conclusion verifiable. Keep tool access read-only by default, scope retrieved context to the incident, and require human approval before any operational change. Measure whether the evidence helps an engineer confirm a diagnosis and choose the next step, rather than counting autonomous actions."
     }
   ],
   "nav": [
